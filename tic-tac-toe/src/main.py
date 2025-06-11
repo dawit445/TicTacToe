@@ -9,6 +9,8 @@ import signal
 import sys
 import time
 
+import utils.transport
+import utils.session
 # Window dimensions
 window_width = 600  # Increased for better visibility
 window_height = 600
